@@ -1,3 +1,4 @@
+
 📊 Orders Report Dashboard
 
 This repository contains a Power BI Orders Report Dashboard designed to analyze and visualize customer orders across different dimensions such as region, category, segment, city, and time trends.
@@ -44,3 +45,5 @@ Ship Mode (Standard, Second, First Class)
 
 This dashboard helps stakeholders monitor order distribution, identify high-performing customer segments, track sales trends over time, and optimize shipping modes. It provides a comprehensive overview to support data-driven decision-making.
 links : https://lookerstudio.google.com/u/0/reporting/07f1f62c-2c62-4d26-b25d-515a45296516/page/TseVF/edit
+
+<img width="798" height="464" alt="image" src="https://github.com/user-attachments/assets/44d8080d-2fe4-4aaf-a571-7805ac006ba2" />
